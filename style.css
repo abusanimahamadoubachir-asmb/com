@@ -1,0 +1,189 @@
+body{
+	font-family: "Century-Gothic", calibri, serif;
+	font-size: 15px;
+	margin: 0px;
+	padding: 0px;
+}
+
+header{
+	height: 100px;
+}
+
+h1{
+	font-size: 50px;
+	text-align: center;
+	font-weight: normal;
+}
+
+footer{
+	height: 80px;
+	background-color: #c5c5c5;
+	border-top: 2px solid #aaa;
+	text-align: center;
+	padding-top: 30px;
+}
+
+nav{
+	background-color: #424558;
+	width: 100%;
+}
+
+nav ul{
+	margin: 0px;
+	padding: 0px;
+}
+
+nav li{
+	list-style-type: none;
+	float: left;
+}
+
+nav a{
+	display: inline-block;
+	text-transform: uppercase;
+	padding: 20px 30px;
+	color: #fff;
+	text-decoration: none;
+	font-size: 16px;
+}
+
+.table{
+	display: table;
+	margin: 0px auto;
+}
+
+.menu-ind:hover, .presentation{
+	border-top: 5px solid #f76;
+	background-color: rgba(255, 100, 90, 0.15);
+}
+
+.menu-exp:hover, .parcours{
+	border-top: 5px solid #5d8;
+	background-color: rgba(80, 200, 100, 0.15);
+}
+
+.menu-hob:hover, .competences{
+	border-top: 5px solid #88e;
+	background-color: rgba(90, 90, 220, 0.15);
+}
+
+.menu-con:hover, .references{
+	border-top: 5px solid #e44d14;
+	background-color: rgba(180, 150, 100, 0.15);
+}
+
+nav li:hover a{
+	padding: 15px 30px 20px 30px;
+}
+
+img{
+	width: 200px;
+	height: 200px;
+}
+
+section{
+	width: 100%;
+	min-height: 300px;
+	padding-bottom: 10px;
+	margin-bottom: 10px;
+}
+
+.sec{
+	margin: 0px 10px;
+}
+
+.left{
+	float: left;
+	width: 30%;
+}
+
+.right{
+	float: left;
+	width: 70%;
+}
+
+.cleft, .cright{
+	float: left;
+	width: 50%;
+}
+
+.sousleft{
+	float: left;
+	width: 70%;
+}
+
+.sousright{
+	float: left;
+	width: 30%;
+} 
+
+.sec::after, .exp::after, .ref::after, .par::after{
+	content: "";
+	display: table;
+	clear: both;
+}
+
+.vert{
+	border-top: 5px solid #5d8;
+	background-color: rgba(80, 200, 100, 0.15);
+}
+
+.bleu{
+	border-top: 5px solid #88e;
+	background-color: rgba(90, 90, 220, 0.15);
+}
+
+.orange{
+	border-top: 5px solid #e44d14;
+	background-color: rgba(180, 150, 100, 0.15);
+}
+
+.rouge{
+	border-top: 5px solid #f76;
+	background-color: rgba(255, 100, 90, 0.15);
+}
+
+.leftexp{
+	float: left;
+	width: 35%;
+}
+
+.rightexp{
+	float: left;
+	width: 60%;
+	margin-left: 5%;
+}
+
+.leftexp img{
+	width: 100%;
+	max-width: 400px;
+	height: 300px;
+}
+
+.leftc, .rightc{
+	text-align: center;
+	text-transform: uppercase;
+	font-size: 20px;
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 780px){
+	h1{
+		color: rgb(100, 120, 240);
+		font-size: 28px;
+		font-weight: bold;
+		padding-top: 20px;
+	}
+	nav li a{
+		font-size: 14px;
+		padding: 10px;
+	}
+	nav li:hover a{
+		padding: 5px 10px 10px 10px;
+	}
+}
